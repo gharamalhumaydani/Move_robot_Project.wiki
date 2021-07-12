@@ -82,6 +82,8 @@ There are 3 simulation environments prepared for TurtleBot3, you can select any 
 * $ export TURTLEBOT3_MODEL=burger
 * $ roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 
+![2021-07-12](https://user-images.githubusercontent.com/86461558/125236244-4ef88080-e2ec-11eb-9405-965028bf86b0.png)
+
 
 2-TurtleBot3 World
 
