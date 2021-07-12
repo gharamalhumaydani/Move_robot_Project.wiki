@@ -91,3 +91,34 @@ There are 3 simulation environments prepared for TurtleBot3, you can select any 
 * $ roslaunch turtlebot3_gazebo turtlebot3_world.launch
 
 
+![Screenshot from 2021-07-11 06-34-17](https://user-images.githubusercontent.com/86461558/125236387-8a934a80-e2ec-11eb-84c3-7ea0906fa076.png)
+
+3-TurtleBot3 House
+
+* $ export TURTLEBOT3_MODEL=waffle_pi
+* $ roslaunch turtlebot3_gazebo turtlebot3_house.launch
+
+**SLAM Simulation**
+
+-Launch Simulation World
+
+* $ export TURTLEBOT3_MODEL=burger
+* $ roslaunch turtlebot3_gazebo turtlebot3_world.launch
+
+![Screenshot from 2021-07-11 06-34-17](https://user-images.githubusercontent.com/86461558/125236387-8a934a80-e2ec-11eb-84c3-7ea0906fa076.png)
+
+-Run SLAM Node
+
+* $ export TURTLEBOT3_MODEL=burger
+* $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
+
+-Run Teleoperation Node
+
+* $ export TURTLEBOT3_MODEL=burger
+* $ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
+
+-Save Map
+
+* $ rosrun map_server map_saver -f ~/map
+
+
